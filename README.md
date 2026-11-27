@@ -1,6 +1,6 @@
 # 🎮 Morpion XO multijoueur en réseau (Java)
 
-Jeu de morpion (Tic-Tac-Toe) **client-serveur** en Java : plusieurs joueurs se connectent à un serveur central par sockets TCP et s'affrontent en temps réel, en match classique ou en tournoi à élimination. Projet individuel.
+Projet individuel réalisé dans le cadre du module **Programmation réseau** (ENSTTIC).
 
 ## Fonctionnalités
 
